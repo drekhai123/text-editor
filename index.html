@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Text Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gradient Text Generator</h1>
+        <div class="input-area">
+            <textarea id="text-input" placeholder="Insert text here..."></textarea>
+        </div>
+        <div class="settings">
+            <div class="setting-item">
+                <label for="font-size">Font Size: </label>
+                <input type="range" id="font-size" min="10" max="100" value="40">
+                <span id="font-size-value">40px</span>
+            </div>
+        </div>
+        <div class="color-controls">
+            <h2>Color Configuration</h2>
+            <div id="color-nodes">
+                <!-- Color nodes will be added here dynamically -->
+            </div>
+            <button id="add-color">Add Color</button>
+        </div>
+        <div class="preview-area">
+            <h2>Preview</h2>
+            <div id="preview"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
